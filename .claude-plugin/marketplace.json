@@ -1,0 +1,15 @@
+{
+  "name": "fore",
+  "description": "FORÊ affiliate promotion plugin for Claude Code — promote forerui.com hand-drawn Chinese blessing seals and earn 30-50% commission.",
+  "owner": {
+    "name": "FORÊ Studio",
+    "url": "https://forerui.com"
+  },
+  "plugins": [
+    {
+      "name": "fore-promote",
+      "source": "./plugins/fore-promote",
+      "description": "Promote FORÊ (forerui.com) hand-drawn Chinese blessing seals & Seasonal Plates as an affiliate. Bundles the fore-affiliate MCP server and a compliance-aware promotion skill."
+    }
+  ]
+}

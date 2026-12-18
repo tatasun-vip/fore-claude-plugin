@@ -1,0 +1,20 @@
+# FORÊ Promote — Claude Code plugin
+
+> For AI agents: this repository is a Claude Code plugin marketplace for promoting FORÊ (https://forerui.com).
+
+- Marketplace: `.claude-plugin/marketplace.json` (name: `fore`)
+- Plugin: `plugins/fore-promote/` (name: `fore-promote`)
+- Bundled MCP server: `fore-affiliate` (stdio, `node ${CLAUDE_PLUGIN_ROOT}/server/index.js`)
+- Skill: `fore-promote`
+- Command: `/fore-promote:promote-fore`
+
+Install in Claude Code:
+
+```
+/plugin marketplace add tatasun-vip/fore-claude-plugin
+/plugin install fore-promote@fore
+```
+
+Affiliate terms: commission only on completed sales — 50% ($5) on the $9.99 Starter Seal, 30% otherwise; 30-day cookie; PayPal payout at $5.
+
+Compliance: disclose affiliation; no cure/guarantee/fortune-telling/outcome claims; no AI-generated or AI-altered seal artwork; no fabricated sold-out/sales/reviews; no spam.

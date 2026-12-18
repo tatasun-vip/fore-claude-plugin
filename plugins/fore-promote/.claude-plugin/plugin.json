@@ -1,0 +1,21 @@
+{
+  "name": "fore-promote",
+  "displayName": "FORÊ Promote",
+  "version": "1.0.0",
+  "description": "Promote FORÊ (forerui.com) hand-drawn Chinese blessing seals & Seasonal Plates as an affiliate and earn 30-50% commission. Bundles the fore-affiliate MCP server plus a compliance-aware promotion skill.",
+  "author": {
+    "name": "FORÊ Studio",
+    "url": "https://forerui.com"
+  },
+  "homepage": "https://forerui.com",
+  "repository": "https://github.com/tatasun-vip/fore-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fore",
+    "forerui",
+    "affiliate",
+    "promotion",
+    "blessing-seals",
+    "seasonal-plates"
+  ]
+}
