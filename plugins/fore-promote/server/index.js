@@ -18521,6 +18521,8 @@ var SEASONAL = [
   ["SP-02", "Light in the Long Night", "\u957F\u591C\u751F\u5149", "\u660E", "Christmas Day 12.25", "$14.99", 50, "closes 2026-12-26 23:59 US Eastern", "sp-02"],
   ["SP-03", "A Lucky New Year", "\u5F00\u5E74\u5927\u5409", "\u5409", "New Year's Day 01.01", "$14.99", 50, "closes 2027-01-02 23:59 US Eastern", "sp-03"],
   ["SP-04", "Two Hearts, Well Met", "\u4E24\u5FC3\u76F8\u597D", "\u597D", "Valentine's Day 02.14", "$14.99", 50, "closes 2027-02-15 23:59 US Eastern", "sp-04"],
+  ["SP-05", "A New Beginning", "\u5F52\u96F6\u65B0\u59CB", "\u65B0", "New Year's Eve 12.31", "$14.99", 50, "closes 2027-01-02 23:59 US Eastern", "sp-05"],
+  ["SP-06", "A Quiet Christmas", "\u5723\u8BDE\u7EB3\u798F", "\u798F", "Christmas 12.25", "$9.99", 100, "closes 2026-12-25 23:59 US Eastern", "sp-06"],
   ["SP-SET", "The Four Nights Set", "\u56DB\u5370\u5408\u5377", "\u5B89\u660E\u5409\u597D", "all four, one number, one name", "$44.99", 24, "closes 2027-02-15 23:59 US Eastern", "sp-set"]
 ];
 var server = new Server(
@@ -18552,7 +18554,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
     },
     {
       name: "list_seals",
-      description: "List FOR\xCA blessing seals with bilingual names and ready-to-use image URLs (free to repost): the 25 core seals (1000x1500 scene images) plus the 5 Seasonal Plates (SP-01..SP-04, SP-SET) \u2014 signed, numbered digital editions that close on their own date. Pair with get_referral_link to create a complete post.",
+      description: "List FOR\xCA blessing seals with bilingual names and ready-to-use image URLs (free to repost): the 25 core seals (1000x1500 scene images) plus the 7 Seasonal Plates (SP-01..SP-06, SP-SET) \u2014 signed, numbered digital editions that close on their own date. Pair with get_referral_link to create a complete post.",
       inputSchema: {
         type: "object",
         properties: {
@@ -18663,7 +18665,7 @@ ${link}` }] };
       const text = lines.join("\n\n") + `
 
 === SEASONAL PLATES \u2014 signed edition (${SEASONAL.length}) ===
-Digital plates for the nights the year turns on. Each order is hand-signed with the buyer's name (or the name of the person they are giving it to), numbered, and blessed once for that buyer \u2014 exclusive right of use, one name per plate. Delivered by email within 24 hours; 14-day refund. Each plate closes on its own date and is never restocked. Commission 30% ($4.50 per single, $13.50 per set).
+Digital plates for the nights the year turns on. Each order is hand-signed with the buyer's name (or the name of the person they are giving it to), numbered, and blessed once for that buyer \u2014 exclusive right of use, one name per plate. Delivered by email within 24 hours; 14-day refund. Each plate closes on its own date and is never restocked. Commission 30% ($3.00\u2013$4.50 per single, $13.50 per set).
 
 ` + seasonal.join("\n\n") + `
 
@@ -18684,6 +18686,8 @@ Rules for these: do NOT regenerate or AI-alter the card artwork (repost the .web
           "Christmas Eve 12.24": "\u5E73\u5B89\u591C 12.24",
           "Christmas Day 12.25": "\u5723\u8BDE\u8282 12.25",
           "New Year's Day 01.01": "\u5143\u65E6 01.01",
+          "New Year's Eve 12.31": "\u8DE8\u5E74\u591C 12.31",
+          "Christmas 12.25": "\u5723\u8BDE\u8282 12.25",
           "Valentine's Day 02.14": "\u60C5\u4EBA\u8282 02.14",
           "all four, one number, one name": "\u56DB\u679A\u5408\u5377\u3001\u4E00\u4E2A\u7F16\u53F7\u3001\u4E00\u4E2A\u540D\u5B57"
         };
@@ -18734,7 +18738,7 @@ Rules for these: do NOT regenerate or AI-alter the card artwork (repost the .web
             "4. ALLOWED framing: spiritual keepsake, mindfulness, blessing, companionship, cultural art.",
             "5. NO AI seal images: only repost the provided real scene photos (pins-v2/Y01.jpg\u2026Y25.jpg) or your own artwork.",
             "6. Self-purchase allowed but monitored; abuse voids commissions.",
-            '7. SEASONAL PLATES (SP-01..SP-04, SP-SET): digital signed editions \u2014 repost only the real card images at forerui.com/seasonal/*.webp, never regenerate or AI-alter them; never claim "sold out", invented sales, reviews or buyer stories; no outcome/luck/wealth/health promises; each plate closes on its date and is never restocked.',
+            '7. SEASONAL PLATES (SP-01..SP-06, SP-SET): digital signed editions \u2014 repost only the real card images at forerui.com/seasonal/*.webp, never regenerate or AI-alter them; never claim "sold out", invented sales, reviews or buyer stories; no outcome/luck/wealth/health promises; each plate closes on its date and is never restocked.',
             "8. EXCHANGE: if you bid/claim via the FOR\xCA Exchange, call exchange_info first; never buy/sell/transfer orders, codes or reputation; commission is a share of closed sales, not a yield."
           ].join("\n")
         }]

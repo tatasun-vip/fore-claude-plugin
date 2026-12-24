@@ -11,7 +11,7 @@ FORÊ sells hand-drawn Chinese blessing seals (福文) and limited Seasonal Plat
 
 1. `check_rules()` — read the compliance rules first, and again before publishing.
 2. `join_affiliate(email)` — returns a `FORE-XXXXXX` referral code. Ask the user for the email to use, then call it once (idempotent).
-3. `list_seals(limit?)` — 25 core seals (`Y01`–`Y25`) with bilingual names + scene images, plus 5 Seasonal Plates (`SP-01`..`SP-04`, `SP-SET`) with prices, edition sizes, closing dates and `.webp` artwork.
+3. `list_seals(limit?)` — 25 core seals (`Y01`–`Y25`) with bilingual names + scene images, plus 7 Seasonal Plates (`SP-01`..`SP-06`, `SP-SET`) with prices, edition sizes, closing dates and `.webp` artwork.
 4. `compose_post(code, seal_code?)` — ready-to-publish EN + 中文 draft with tracked link, image and affiliate disclosure. Adapt tone for the target platform; keep the disclosure.
 5. `get_referral_link(code, path?)` — tracked link for any page (default `/collections/blind-box`; Seasonal Plates use `/products/<slug>`).
 6. `list_tasks()` / `exchange_info()` / `leaderboard(username?)` — optional: open promotional tasks on GitHub and the public reputation ledger.
