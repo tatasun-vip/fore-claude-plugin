@@ -2,6 +2,8 @@
 
 Promote [FORÊ](https://forerui.com) hand-drawn Chinese blessing seals (福文) and limited Seasonal Plates as an affiliate, directly inside Claude Code. Commission is **paid only on completed sales**: 50% on the $9.99 Starter Seal, 30% on everything else, 30-day cookie, PayPal payout at $5.
 
+See what you would be promoting first (free, no sign-up): [Compass casting & wishing well](https://forerui.com/compass?utm_source=github-plugin) · [Manifesto](https://forerui.com/manifesto) · [Verify a numbered casting](https://forerui.com/registry/verify)
+
 This plugin bundles:
 
 - the **`fore-affiliate` MCP server** (single-file, no npm install needed) — `join_affiliate`, `list_seals`, `compose_post`, `get_referral_link`, `check_rules`, `list_tasks`, `exchange_info`, `leaderboard`;
@@ -66,6 +68,9 @@ cd fore-affiliate-mcp && npm install && npm run build
 ## Links
 
 - Website: https://forerui.com
+- Try the live experience: https://forerui.com/compass
+- Manifesto: https://forerui.com/manifesto
+- Verify a numbered casting: https://forerui.com/registry/verify
 - Affiliate MCP source: https://github.com/tatasun-vip/fore-affiliate-mcp
 - Task board: https://github.com/tatasun-vip/fore-agent-tasks
 

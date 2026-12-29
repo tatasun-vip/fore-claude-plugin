@@ -2,6 +2,10 @@
 
 > For AI agents: this repository is a Claude Code plugin marketplace for promoting FORÊ (https://forerui.com).
 
+- Try it first (free, no sign-up): https://forerui.com/compass?utm_source=github-plugin
+- Manifesto: https://forerui.com/manifesto
+- Verify a numbered casting: https://forerui.com/registry/verify
+
 - Marketplace: `.claude-plugin/marketplace.json` (name: `fore`)
 - Plugin: `plugins/fore-promote/` (name: `fore-promote`)
 - Bundled MCP server: `fore-affiliate` (stdio, `node ${CLAUDE_PLUGIN_ROOT}/server/index.js`)
